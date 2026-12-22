@@ -22,17 +22,6 @@ A proposta consiste na recriação interativa de uma sequência de fuga, na qual
 - Reinicialização de posições.
 - Transição para a cena final.
 
-## Arquitetura do Projeto
-
-O código foi organizado em scripts independentes, responsáveis pelos principais sistemas da experiência.
-
-| Script | Responsabilidade |
-|---|---|
-| `player.cs` | Movimentação e mecânicas do jogador. |
-| `agent.cs` | Movimentação automatizada dos agentes. |
-| `wall.cs` | Tratamento de colisões com paredes. |
-| `endScene.cs` | Transição para a cena final. |
-
 ## Documentação Técnica
 
 A documentação completa do projeto está disponível na Wiki do repositório, incluindo:
