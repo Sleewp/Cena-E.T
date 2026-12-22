@@ -4,13 +4,6 @@ Projeto acadêmico desenvolvido utilizando Unity Engine e C#, inspirado em uma d
 
 A proposta consiste na recriação interativa de uma sequência de fuga, na qual o jogador controla Elliott e E.T. enquanto tenta escapar dos agentes do governo em um ambiente urbano.
 
-## Tecnologias Utilizadas
-
-- **Unity Engine:** desenvolvimento do ambiente tridimensional e integração dos elementos do jogo.
-- **C#:** implementação das mecânicas e da lógica de funcionamento.
-- **Unity Physics:** gerenciamento de colisões e interações físicas.
-- **Scene Management:** gerenciamento da transição entre cenas.
-
 ## Principais Funcionalidades
 
 - Movimentação contínua do jogador.
