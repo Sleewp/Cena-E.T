@@ -4,17 +4,6 @@ Projeto acadêmico desenvolvido na Unity, inspirado em uma das cenas mais marcan
 
 O projeto consiste na recriação interativa de uma sequência de fuga, na qual o jogador controla Elliott e E.T. enquanto tenta escapar dos agentes do governo em um ambiente urbano.
 
-## Principais Funcionalidades
-
-- Movimentação contínua do jogador.
-- Controle de deslocamento lateral.
-- Sistema de aceleração progressiva.
-- Redução de velocidade ao atingir obstáculos.
-- Movimentação automatizada dos agentes por waypoints.
-- Detecção e tratamento de colisões.
-- Reinicialização de posições.
-- Transição para a cena final.
-
 ## Documentação Técnica
 
 A documentação completa do projeto está disponível na Wiki do repositório, incluindo:
